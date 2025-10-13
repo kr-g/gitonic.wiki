@@ -1,1 +1,1 @@
-[Support](https://github.com/kr-g/gitonic/wiki/Support)
+[Support and Sponsorship](https://github.com/kr-g/gitonic/wiki/Support)
